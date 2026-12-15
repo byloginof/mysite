@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Мой сайт</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 40px auto; background: #d4f0ff; }
+    #answer { margin-top: 15px; padding: 10px; background: #eef; border-radius: 8px; display: none; }
+  </style>
+</head>
+<body>
+  <h1>МАМА У МЕНЯ ПОЛУЧИЛОСЬ ЭТО СДЕЛАТЬ :)</h1>
+  <input id="name" placeholder="Как тебя зовут?">
+  <button onclick="sayHello()">Нажми меня</button>
+  <div id="answer"></div>
+
+  <script>
+    function sayHello() {
+      const name = document.getElementById('name').value;
+      const box = document.getElementById('answer');
+      box.textContent = name ? `Привет, ${name}!` : 'Введи имя!';
+      box.style.display = 'block';
+    }
+  </script>
+</body>
+</html>
